@@ -1,79 +1,142 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Quick Design Shop — fixed-price online orders</title>
-<meta name="description" content="Fixed-price online design and document services: logo vectorizing, photo cleanup, letterheads, posters and document summaries.">
-<link rel="stylesheet" href="styles.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101112">
+  <title>Quick Design Shop — fixed-price online orders</title>
+  <meta name="description" content="Fixed-price design and document help, delivered online. Pick a service, send your files, and receive the finished work by email within the stated delivery time.">
+  <link rel="stylesheet" href="shop.css">
 </head>
-<body>
-<header class="top">
-  <div class="wrap">
-    <strong class="brand">Quick Design Shop</strong>
-    <nav><a href="#services">Services</a><a href="#order">Order</a></nav>
-  </div>
-</header>
-
-<main>
-  <section class="hero">
-    <div class="wrap">
-      <h1>Fixed-price design and document help, delivered online.</h1>
-      <p>Pick a service, send your files, and receive the finished work by email within the stated delivery time.</p>
-      <a class="btn" href="#services">See services</a>
+<body id="top">
+  <a class="skip" href="#services">Skip to services</a>
+  <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+    <defs>
+      <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 20 20 4M5 4h15v15"/></symbol>
+      <symbol id="clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 6v6l4 2"/></symbol>
+      <symbol id="mail" viewBox="0 0 24 24"><rect x="2" y="4.5" width="20" height="15" rx="2"/><path d="m3 6 9 7 9-7"/></symbol>
+    </defs>
+  </svg>
+  <header>
+    <div class="wrap bar">
+      <a class="brand" href="#top">
+        <svg viewBox="0 0 54 42" fill="currentColor" aria-hidden="true">
+          <path fill-rule="evenodd" d="M31 1a19 19 0 1 1 0 38 19 19 0 0 1 0-38Zm0 9a10 10 0 1 0 0 20 10 10 0 0 0 0-20Z"/>
+          <path d="M28 23h12l13 18H41ZM6 7h11l-3 6H3Zm-4 10h10l-1 6H0Zm1 10h10l4 6H6Z"/>
+        </svg>Quick Design Shop
+      </a>
+      <nav aria-label="Main">
+        <a href="#services">Services</a>
+        <a href="#order">Order <svg class="ico" aria-hidden="true"><use href="#mail"/></svg></a>
+      </nav>
     </div>
-  </section>
-
-  <section id="services" class="wrap">
-    <h2>Services</h2>
-    <div class="grid">
-      <article class="card">
-        <h3>Logo Rescue</h3>
-        <p class="price">$25</p>
-        <p>Blurry logo turned into a sharp, scalable version, up to three solid colours. Delivered as SVG, PDF and transparent PNG.</p>
-        <p class="meta">Delivery: 24 hours · one revision</p>
-        <a class="btn small" href="https://buy.stripe.com/5kQ14paYO7BwcBEgovfjG00">Buy now</a>
-      </article>
-      <article class="card">
-        <h3>Product Photo Cleanup</h3>
-        <p class="price">$20</p>
-        <p>Five product photos: white backgrounds, matching crops, brightness correction. Glass, jewellery and complex reflections excluded.</p>
-        <p class="meta">Delivery: 48 hours · one revision</p>
-        <a class="btn small" href="https://buy.stripe.com/6oU14p7MCdZUcBE0pxfjG01">Buy now</a>
-      </article>
-      <article class="card">
-        <h3>Business Letterhead</h3>
-        <p class="price">$25</p>
-        <p>One A4 or US Letter letterhead built from your logo and contact details. Editable DOCX plus PDF proof.</p>
-        <p class="meta">Delivery: 48 hours · one revision</p>
-        <a class="btn small" href="https://buy.stripe.com/5kQ7sN3wm094bxAa07fjG02">Buy now</a>
-      </article>
-      <article class="card">
-        <h3>Promotional Poster</h3>
-        <p class="price">$35</p>
-        <p>One poster, one size, using your text, logo and photo. PDF with 3 mm bleed and matching PNG. Digital only.</p>
-        <p class="meta">Delivery: 72 hours · one revision</p>
-        <a class="btn small" href="https://buy.stripe.com/aFa28t2si4pk1X0fkrfjG03">Buy now</a>
-      </article>
-      <article class="card">
-        <h3>Document Summary</h3>
-        <p class="price">$30</p>
-        <p>One non-sensitive document up to 15 pages or 5,000 words. One-page summary with five findings, action items and page references. General business documents only.</p>
-        <p class="meta">Delivery: 48 hours · one correction round</p>
-        <a class="btn small" href="https://buy.stripe.com/9B64gB3wmdZUfNQegnfjG04">Buy now</a>
-      </article>
-    </div>
-  </section>
-
-  <section id="order" class="wrap">
-    <h2>Order</h2>
-    <p>Email <a href="mailto:fanaticdrops@outlook.com?subject=Order%20request">fanaticdrops@outlook.com</a> with the service name, your files or a short description, and any brand details. Payment is arranged before work starts.</p>
-    <p class="note">Portfolio samples are fictional demonstrations, not client work.</p>
-  </section>
-</main>
-
-<footer class="wrap foot">
-  <p>Prices in USD. Payment processing fees may apply.</p>
-</footer>
+  </header>
+  <main>
+    <section class="hero" aria-labelledby="headline">
+      <div class="wrap spread">
+        <div class="copy">
+          <p class="time"><svg class="ico" aria-hidden="true"><use href="#clock"/></svg>24–72 hours</p>
+          <h1 id="headline">Fixed-price design <span>and document help,</span> <em>delivered online.</em></h1>
+          <p class="intro">Pick a service, send your files, and receive the finished work by email within the stated delivery time.</p>
+          <a class="btn primary" href="#services">See services <svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2v19M4 13l8 8 8-8"/></svg></a>
+        </div>
+        <figure class="cover">
+          <img src="studio.png" width="1280" height="960" fetchpriority="high" alt="Fictional Koi Club identity: a red illustrated poster, cream letterhead and yellow cards on cobalt blue.">
+        </figure>
+      </div>
+    </section>
+    <section id="services" class="wrap" aria-labelledby="menu">
+      <div class="heading">
+        <h2 id="menu">Services</h2>
+        <p class="note">Portfolio samples are fictional demonstrations, not client work.</p>
+      </div>
+      <div class="grid">
+        <article class="card">
+          <div class="sample petal">
+            <svg viewBox="0 0 420 260" role="img" aria-label="A blurry Petal flower logo redrawn as a sharp, solid-colour mark.">
+              <defs>
+                <filter id="blur" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="3.4"/></filter>
+                <g id="bloom" fill="#191019">
+                  <ellipse id="petal" rx="16" ry="33" cy="-25"/>
+                  <use href="#petal" transform="rotate(45)"/><use href="#petal" transform="rotate(90)"/>
+                  <use href="#petal" transform="rotate(135)"/><use href="#petal" transform="rotate(180)"/>
+                  <use href="#petal" transform="rotate(225)"/><use href="#petal" transform="rotate(270)"/>
+                  <use href="#petal" transform="rotate(315)"/><circle r="21" fill="#ffdb32"/>
+                  <text y="109" x="-3" font-family="Helvetica Neue, Arial, sans-serif" font-weight="900" font-size="60" text-anchor="middle" letter-spacing="-4.5">Petal</text>
+                </g>
+              </defs>
+              <use href="#bloom" transform="translate(100 105)" filter="url(#blur)"/>
+              <path d="M190 130h40m-14-14 14 14-14 14" stroke="#191019" stroke-width="4" fill="none"/>
+              <use href="#bloom" transform="translate(318 105)"/>
+            </svg>
+          </div>
+          <div class="body">
+            <div class="title"><h3>Logo Rescue</h3><p class="price">$25</p></div>
+            <p class="desc">Blurry logo turned into a sharp, scalable version, up to three solid colours. Delivered as SVG, PDF and transparent PNG.</p>
+            <p class="meta"><svg class="ico" aria-hidden="true"><use href="#clock"/></svg><span><b>Delivery: 24 hours</b> · one revision</span></p>
+            <a class="btn buy" href="https://buy.stripe.com/5kQ14paYO7BwcBEgovfjG00" aria-label="Buy now: Logo Rescue for $25 on Stripe">Buy now <svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="sample product" role="img" aria-label="Orange running shoe on a clean white background."><img src="catalog.png" width="1440" height="960" alt=""></div>
+          <div class="body">
+            <div class="title"><h3>Product Photo Cleanup</h3><p class="price">$20</p></div>
+            <p class="desc">Five product photos: white backgrounds, matching crops, brightness correction. Glass, jewellery and complex reflections excluded.</p>
+            <p class="meta"><svg class="ico" aria-hidden="true"><use href="#clock"/></svg><span><b>Delivery: 48 hours</b> · one revision</span></p>
+            <a class="btn buy" href="https://buy.stripe.com/6oU14p7MCdZUcBE0pxfjG01" aria-label="Buy now: Product Photo Cleanup for $20 on Stripe">Buy now <svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="sample letter" role="img" aria-label="Cream Linden letterhead with a green leaf logo and matching envelope."><img src="catalog.png" width="1440" height="960" alt=""></div>
+          <div class="body">
+            <div class="title"><h3>Business Letterhead</h3><p class="price">$25</p></div>
+            <p class="desc">One A4 or US Letter letterhead built from your logo and contact details. Editable DOCX plus PDF proof.</p>
+            <p class="meta"><svg class="ico" aria-hidden="true"><use href="#clock"/></svg><span><b>Delivery: 48 hours</b> · one revision</span></p>
+            <a class="btn buy" href="https://buy.stripe.com/5kQ7sN3wm094bxAa07fjG02" aria-label="Buy now: Business Letterhead for $25 on Stripe">Buy now <svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="sample poster" role="img" aria-label="Blue and black jazz poster with a white wave pattern on concrete."><img src="catalog.png" width="1440" height="960" alt=""></div>
+          <div class="body">
+            <div class="title"><h3>Promotional Poster</h3><p class="price">$35</p></div>
+            <p class="desc">One poster, one size, using your text, logo and photo. PDF with 3 mm bleed and matching PNG. Digital only.</p>
+            <p class="meta"><svg class="ico" aria-hidden="true"><use href="#clock"/></svg><span><b>Delivery: 72 hours</b> · one revision</span></p>
+            <a class="btn buy" href="https://buy.stripe.com/aFa28t2si4pk1X0fkrfjG03" aria-label="Buy now: Promotional Poster for $35 on Stripe">Buy now <svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></a>
+          </div>
+        </article>
+        <article class="card">
+          <div class="sample brief" role="img" aria-label="One-page business summary with highlighted findings and a bar chart."><img src="catalog.png" width="1440" height="960" alt=""></div>
+          <div class="body">
+            <div class="title"><h3>Document Summary</h3><p class="price">$30</p></div>
+            <p class="desc">One non-sensitive document up to 15 pages or 5,000 words. One-page summary with five findings, action items and page references. General business documents only.</p>
+            <p class="meta"><svg class="ico" aria-hidden="true"><use href="#clock"/></svg><span><b>Delivery: 48 hours</b> · one correction round</span></p>
+            <a class="btn buy" href="https://buy.stripe.com/9B64gB3wmdZUfNQegnfjG04" aria-label="Buy now: Document Summary for $30 on Stripe">Buy now <svg class="ico" aria-hidden="true"><use href="#arrow"/></svg></a>
+          </div>
+        </article>
+        <section id="order" class="card order" aria-labelledby="contact">
+          <div class="sample envelope" aria-hidden="true">
+            <svg viewBox="0 0 420 260" fill="none">
+              <g transform="rotate(-12 210 130)">
+                <path d="M86 61h250v162H86z" fill="#090f79"/>
+                <path d="M81 49h250v162H81z" fill="#ffbe13"/>
+                <path d="M81 49 206 154 331 49v162H81Z" fill="#ffe82e"/>
+                <path d="M81 211 208 109 331 211" fill="#ffda00"/>
+                <path d="M81 49 206 157 331 49" fill="#b38213"/>
+                <path d="M81 49 206 147 331 49" fill="#fff070"/>
+                <circle cx="206" cy="143" r="23" fill="#141414"/>
+                <path d="M206 126q2 15 17 17-15 2-17 17-2-15-17-17 15-2 17-17" fill="#fff"/>
+              </g>
+            </svg>
+          </div>
+          <div class="body">
+            <h2 id="contact">Order</h2>
+            <p>Email <a class="address" href="mailto:quickdesignshop@hotmail.com?subject=Order%20request">quickdesignshop@hotmail.com</a> with the service name, your files or a short description, and any brand details. Payment is arranged before work starts.</p>
+            <a class="btn" href="mailto:quickdesignshop@hotmail.com?subject=Order%20request">Order by email <svg class="ico" aria-hidden="true"><use href="#mail"/></svg></a>
+          </div>
+        </section>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap bar"><strong>Quick Design Shop</strong><p>Prices in USD. Payment processing fees may apply.</p><a href="#top" aria-label="Back to top"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22V3M4 11l8-8 8 8"/></svg></a></div></footer>
 </body>
 </html>

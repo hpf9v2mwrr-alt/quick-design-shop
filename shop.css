@@ -1,0 +1,157 @@
+:root {
+  --ink:#101112;
+  --paper:#f5f3ed;
+  --yellow:#ffde22;
+  --blue:#1535d7;
+  --body:#404143;
+  font:16px/1.5 'Helvetica Neue',Helvetica,Arial,sans-serif;
+  color:var(--ink);
+  background:var(--paper);
+  -webkit-text-size-adjust:100%;
+}
+*,*::before,*::after { box-sizing:border-box }
+body,h1,h2,h3,p,figure { margin:0 }
+img,svg { display:block; max-width:100% }
+img { height:auto }
+a { color:inherit; text-underline-offset:.2em }
+:focus-visible { outline:3px solid var(--blue); outline-offset:4px }
+header :focus-visible,.hero :focus-visible,.order :focus-visible,footer :focus-visible { outline-color:white }
+.skip { position:absolute; left:12px; top:-8rem; z-index:2; padding:12px; background:white }
+.skip:focus { top:12px }
+.defs { position:absolute; width:0; height:0; overflow:hidden }
+.ico { flex:none; width:1.2em; height:1.2em; fill:none; stroke:currentColor; stroke-width:2; stroke-linecap:round; stroke-linejoin:round }
+.wrap { width:min(90%,1296px); max-width:100%; margin-inline:auto }
+.bar,.brand,nav,nav a,.btn,.time,.heading,.meta,.title,footer a { display:flex; align-items:center }
+.bar,.heading,.title,.btn { justify-content:space-between; gap:16px }
+header,.hero,footer { background:var(--ink); color:#fff }
+header .bar { min-height:82px; border-bottom:1px solid #ffffff38; padding-block:12px; flex-wrap:wrap }
+header nav { flex-wrap:wrap; max-width:100%; margin-left:auto }
+.brand,nav a,.btn { font-weight:700; text-decoration:none; line-height:1.16 }
+.brand { gap:10px; font-size:1.52rem; letter-spacing:-.055em; min-height:46px }
+.brand svg { width:47px; color:var(--yellow); flex:none }
+nav { gap:clamp(22px,3vw,52px); font-size:.97rem }
+nav a { min-height:46px; justify-content:center; gap:12px }
+nav a:hover,footer a:hover { color:var(--yellow) }
+nav a:last-child { border:1px solid #ffffff87; padding:10px 20px; border-radius:40px }
+nav a:last-child:hover { border-color:currentColor }
+.spread { display:grid; grid-template-columns:minmax(0,1fr) minmax(0,1.04fr); align-items:center; gap:4%; padding-block:clamp(40px,4vw,66px) }
+.spread > *,.grid > *,.bar > *,.heading > *,.title h3,.meta span,.btn { min-width:0; max-width:100%; overflow-wrap:anywhere }
+.time { color:var(--yellow); gap:9px; font:700 .88rem/1.5 'SFMono-Regular',Consolas,'Liberation Mono',monospace; letter-spacing:.065em; text-transform:uppercase }
+.time .ico { width:20px; height:20px }
+h1 { font-size:clamp(2.4rem,4.85vw,4.38rem); line-height:1.01; font-weight:700; letter-spacing:-.061em; margin:22px 0 24px -.045em; text-wrap:balance }
+h1 span,h1 em { display:block }
+h1 em { color:var(--yellow); font:italic 1.095em/.99 Georgia,'Times New Roman',serif; letter-spacing:-.065em; margin-top:.035em }
+.intro { max-width:24em; color:#e0dfdb; font-size:clamp(1.06rem,1.4vw,1.27rem); letter-spacing:-.01em; line-height:1.45; text-wrap:pretty }
+.btn { background:var(--ink); color:white; border-radius:9px; min-height:52px; padding:14px 21px; font-size:1.05rem; letter-spacing:-.015em }
+.primary,.order .btn { color:var(--ink); background:var(--yellow) }
+.primary { margin-top:28px; min-height:56px; width:fit-content; font-size:1.1rem; gap:36px; padding-inline:24px }
+.primary:hover,.order .btn:hover { background:white }
+.cover { background:#0825ba; overflow:hidden; border-radius:16px }
+.cover img { width:100%; height:auto }
+#services { padding-block:clamp(42px,4.25vw,72px) clamp(56px,5.5vw,88px) }
+.heading { margin-bottom:30px; flex-wrap:wrap; align-items:baseline; gap:12px }
+h2 { font-size:clamp(2.6rem,4.4vw,4rem); letter-spacing:-.067em; line-height:1 }
+.note { font-size:.94rem; color:var(--body); text-wrap:pretty }
+.grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:28px 22px }
+.card { display:flex; flex-direction:column; background:white; border-radius:16px; border:1px solid #d2d0c9 }
+.sample { position:relative; aspect-ratio:3/2; width:100%; flex:none; overflow:hidden; border-radius:15px 15px 0 0 }
+.sample svg { width:100%; height:100%; position:absolute; inset:0 }
+.petal { background:#ff93c9 }
+/* Crop the shared catalog inside each labelled frame, without oversized image boxes. */
+.sample img { display:none }
+.product,.letter,.poster,.brief { background-image:url('catalog.png'); background-size:204% 204%; background-repeat:no-repeat }
+.product { background-position:1% 1% }
+.letter { background-position:99% 1% }
+.poster { background-position:1% 99% }
+.brief { background-position:99% 99% }
+.product { box-shadow:inset 0 -1px #eee }
+.product::after { content:''; position:absolute; inset:auto 0 0; height:1px; background:#eee }
+.body { padding:clamp(19px,1.68vw,25px); display:flex; flex-direction:column; flex:1 }
+.title { align-items:flex-start; margin-bottom:14px; gap:10px }
+h3,.price,#contact { font-weight:700; font-size:clamp(1.43rem,1.85vw,1.7rem); line-height:1.08; letter-spacing:-.05em; text-wrap:balance; overflow-wrap:anywhere }
+.price { flex:none; color:var(--blue); font-variant-numeric:tabular-nums }
+.desc { color:var(--body); margin-bottom:22px; text-wrap:pretty }
+.meta { margin-top:auto; gap:7px; border-top:1px solid #deddd7; padding-block:16px; font-size:.89rem; line-height:1.4; letter-spacing:-.01em }
+.meta .ico { color:var(--blue) }
+.buy:hover { background:var(--blue) }
+.order { background:var(--blue); border-color:var(--blue); color:white }
+#contact { margin-bottom:14px }
+.address { color:white; font-weight:700; overflow-wrap:anywhere }
+.address:hover { color:var(--yellow) }
+.order p { margin-bottom:24px; text-wrap:pretty }
+.order .btn { margin-top:auto }
+footer .bar { min-height:102px; padding-block:24px; font-size:.92rem; flex-wrap:wrap }
+footer strong { font-size:1.23rem; letter-spacing:-.045em }
+footer p { color:#deddd7 }
+footer a { width:46px; height:46px; justify-content:center; border-radius:50%; border:1px solid #ffffff87 }
+@media(max-width:1110px) {
+  .wrap { width:92% }
+  .grid { grid-template-columns:repeat(2,minmax(0,1fr)); gap:22px }
+  .spread { gap:3%; grid-template-columns:repeat(2,minmax(0,1fr)) }
+  .primary { margin-top:22px; min-height:52px }
+  h1 { margin-block:16px 20px }
+  .body { padding:22px }
+}
+@media(max-width:820px) {
+  .brand { font-size:1.3rem }
+  header .bar { min-height:72px }
+  .spread { padding-block:34px }
+  .intro { font-size:1rem }
+  h1 { font-size:4.85vw }
+  .grid { gap:20px 16px }
+  .body { padding:18px }
+  .meta { font-size:.86rem }
+  .heading { margin-bottom:22px }
+}
+@media(max-width:700px) {
+  .wrap { width:90% }
+  .spread,.grid { grid-template-columns:minmax(0,1fr) }
+  .spread { gap:30px; padding-block:34px 28px }
+  .copy,.cover { width:100% }
+  .grid { gap:24px }
+  header .bar { gap:8px; min-height:68px; padding-block:10px }
+  .brand { gap:6px; font-size:1.16rem }
+  .brand svg { width:36px }
+  nav { gap:16px; font-size:.89rem }
+  nav a:last-child { padding:10px 14px; gap:8px }
+  h1 { font-size:min(9.6vw,3.9rem); margin:15px 0 20px; line-height:1.045 }
+  .time { font-size:.8rem }
+  .time .ico { width:18px; height:18px }
+  .intro { max-width:30em; font-size:1.05rem }
+  .primary { width:100%; padding-inline:20px; gap:12px }
+  .heading { gap:12px }
+  .note { font-size:.9rem }
+  .body { padding:21px }
+  .meta { font-size:.89rem }
+  h3,.price,#contact { font-size:1.55rem }
+  footer .bar { gap:12px }
+  footer p { order:1; width:100% }
+}
+@media(max-width:480px) {
+  nav a:first-child { display:none }
+  .cover { border-radius:12px }
+  #services { padding-block:34px 42px }
+}
+@media(max-width:360px) {
+  .brand { font-size:1.05rem }
+  .brand svg { width:30px }
+  nav a:last-child { padding:10px 12px }
+  nav .ico { display:none }
+  .body { padding:16px }
+  h3,.price,#contact { font-size:1.34rem }
+  .meta { font-size:.85rem }
+}
+@media(prefers-reduced-motion:no-preference) {
+  html { scroll-behavior:smooth }
+  .cover img { animation:settle .7s cubic-bezier(.2,.65,.2,1) }
+  @keyframes settle { from { transform:scale(1.04) } }
+  .btn,.btn .ico,nav a,.envelope svg { transition:transform .25s ease,background .2s,color .2s }
+  .product,.letter,.poster,.brief { transition:background-size .25s ease }
+  .btn:hover .ico { transform:translate(2px,-2px) }
+  .primary:hover .ico { transform:translateY(3px) }
+  .btn:active { transform:translateY(1px) }
+}
+@media(hover:hover) and (prefers-reduced-motion:no-preference) {
+  .card:hover :is(.product,.letter,.poster,.brief) { background-size:209% 209% }
+  .order:hover .envelope svg { transform:rotate(6deg) }
+}
